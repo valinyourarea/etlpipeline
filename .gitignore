@@ -1,0 +1,11 @@
+.env
+data/
+logs/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+airflow.db
+.DS_Store
+*.parquet
+reports/dashboard.html
